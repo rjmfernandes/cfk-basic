@@ -1,0 +1,8 @@
+.DS_Store
+.vscode
+.idea
+
+confluent-kubernetes-examples
+
+create-topic-policy/.idea
+create-topic-policy/target
